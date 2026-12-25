@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://randkurn.xyz/sidang/sitemap.xml

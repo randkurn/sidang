@@ -1,0 +1,12 @@
+{
+  "name": "SIDANG!",
+  "short_name": "SIDANG!",
+  "description": "Cari bukti, tangkap kebohongannya, teriak KEBERATAN!",
+  "lang": "id",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#141A2E",
+  "theme_color": "#0b0e1a",
+  "icons": [{ "src": "./ikon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
